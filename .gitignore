@@ -1,0 +1,16 @@
+# Banco de dados e exportações — gerados automaticamente na primeira
+# execução (create_tables() em db_manager.py cria a pasta e o arquivo)
+data/
+export/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+.venv/
+venv/
+
+.vscode/
+.idea/
+.DS_Store
