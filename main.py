@@ -51,7 +51,9 @@ def main():
                 data_cobranca = f"{datetime.now().year}-{int(mes_cobranca):02d}-{int(dia_cobranca):02d}"
 
             # Término opcional da cobrança (ex: promoção com fim marcado)
-            termino_cobranca = input("Deseja adicionar um término para a cobrança? (MM-YYYY ou pressione Enter para não): ").strip()
+            termino_cobranca = input("Deseja adicionar um término para a cobrança? (AAAA-MM-DD ou pressione Enter para não): ").strip()
+            while termino_cobranca and not validar_data(termino_cobranca):
+                termino_cobranca = input("Data inválida. Use o formato AAAA-MM-DD (ou pressione Enter para não adicionar): ").strip()
             termino_cobranca = termino_cobranca if termino_cobranca else None
 
             # Adicionar assinatura ao banco de dados
